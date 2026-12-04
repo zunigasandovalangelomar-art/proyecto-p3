@@ -1,0 +1,102 @@
+html<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CETIS 128 Festivities</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#eef1f5}
+header{background:#7a1c1c;color:#fff;text-align:center;padding:clamp(15px,4vw,25px) 10px}
+header h1{font-size:clamp(22px,6vw,32px)}
+header p{font-size:clamp(13px,3.5vw,16px)}
+nav{background:#222;position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:8px;padding:10px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;background:#444;padding:10px 14px;border-radius:8px;font-size:clamp(13px,3.5vw,15px);text-align:center;flex:1 1 auto;max-width:180px}
+nav a:hover{background:#7a1c1c}
+marquee{padding:8px;font-weight:bold;color:#fff;font-size:clamp(14px,4vw,19px)}
+section{max-width:1000px;width:92%;margin:15px auto;background:#fff;padding:clamp(12px,4vw,22px);border-radius:12px}
+section h2{font-size:clamp(19px,5vw,26px)}
+section p{font-size:clamp(14px,4vw,16px);line-height:1.5}
+.marco{border:5px double #7a1c1c;padding:clamp(10px,3vw,15px);border-radius:10px}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;justify-content:center;margin-top:10px}
+.galeria img{width:100%;height:140px;object-fit:cover;border-radius:8px;transition:.3s}
+.galeria img:hover{transform:scale(1.05)}
+.mascara{width:min(180px,50vw);height:min(180px,50vw);object-fit:cover;border-radius:50%;display:block;margin:10px auto}
+.transp{opacity:.6}.transp:hover{opacity:1}
+.corazon,.calavera,.arbol{font-size:clamp(30px,8vw,40px);display:inline-block;animation:a 1.2s infinite}
+@keyframes a{50%{transform:scale(1.3) translateY(-8px)}}
+audio,video{width:100%;max-width:100%;margin:10px 0}
+form{background:#eee;padding:12px;border-radius:10px;margin-top:12px}
+input,textarea,select{width:100%;padding:10px;margin:5px 0;border-radius:6px;border:1px solid #aaa;font-size:16px}
+button{background:#7a1c1c;color:#fff;border:0;padding:12px 18px;border-radius:8px;width:100%;font-size:16px;cursor:pointer}
+/* CELULAR */
+@media(max-width:600px){
+  nav{flex-direction:column;align-items:stretch}
+  nav a{max-width:none}
+  .galeria{grid-template-columns:1fr 1fr}
+  .galeria img{height:120px}
+}
+/* TABLET */
+@media(min-width:601px) and (max-width:900px){
+  .galeria{grid-template-columns:repeat(2,1fr)}
+  button{width:auto}
+}
+/* COMPUTADORA */
+@media(min-width:901px){
+  button{width:auto}
+  .galeria{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<header><h1>CETIS 128</h1><p>Festivities at our school • Cd. Juárez</p></header>
+<nav>
+<a href="#san">Valentine's Day</a><a href="#est">Student's Day</a>
+<a href="#mue">Day of the Dead</a><a href="#nav">Christmas</a>
+</nav>
+
+<section id="san">
+<marquee style="background:#e91e63">❤️ VALENTINE'S DAY • February 14 ❤️</marquee>
+<div class="marco"><h2>Valentine's Day <span class="corazon">❤️</span></h2>
+<p>Fair, letter mailbox, joke civil registry and sale of roses and chocolates in the courtyard.</p>
+<img class="mascara" src="https://picsum.photos/300/300?random=1">
+<p class="transp">At CETIS, February 14 is more about friendship than couples.</p></div>
+<div class="galeria"><img src="https://picsum.photos/300/200?random=11"><img src="https://picsum.photos/300/200?random=12"><img src="https://picsum.photos/300/200?random=13"></div>
+<audio controls src="Officialalex425 - Dame Amor (official Audio).mp3"></audio>
+<video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+<form><h3>Mailbox</h3><input placeholder="Your name and group"><input placeholder="Who is it for?"><textarea placeholder="Your message..."></textarea><button>Send</button></form>
+</section>
+
+<section id="est">
+<marquee style="background:#2196f3">🎓 STUDENT'S DAY • May 23 🎓</marquee>
+<div class="marco"><h2>Student's Day 🎓</h2>
+<p>Soccer tournaments, rally, contests, music, dances and gathering by specialty.</p>
+<img class="mascara" src="https://picsum.photos/300/300?random=2"></div>
+<div class="galeria"><img src="https://picsum.photos/300/200?random=21"><img src="https://picsum.photos/300/200?random=22"><img src="https://picsum.photos/300/200?random=23"></div>
+<audio controls src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"></audio>
+<form><h3>Register rally / tournament</h3><input placeholder="Team name"><select><option>Soccer</option><option>Rally</option><option>Dance</option><option>Video games</option></select><input placeholder="Your group"><button>Register</button></form>
+</section>
+
+<section id="mue">
+<marquee style="background:#ff9800">💀 DAY OF THE DEAD • Nov 1 and 2 💀</marquee>
+<div class="marco"><h2>Day of the Dead <span class="calavera">💀</span></h2>
+<p>Offerings and altars by group, catrina contest, literary skulls and exhibition.</p>
+<img class="mascara" src="https://picsum.photos/300/300?random=3"></div>
+<div class="galeria"><img src="https://picsum.photos/300/200?random=31"><img src="https://picsum.photos/300/200?random=32"><img src="https://picsum.photos/300/200?random=33"></div>
+<audio controls src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"></audio>
+<form><h3>Altar Contest</h3><input placeholder="Group. Ex: 3B"><input placeholder="Who is it dedicated to?"><textarea placeholder="Describe your altar..."></textarea><button>Register</button></form>
+</section>
+
+<section id="nav">
+<marquee style="background:#2e7d32">🎄 CHRISTMAS • December 🎄</marquee>
+<div class="marco"><h2>Christmas <span class="arbol">🎄</span></h2>
+<p>Posada, gift exchange by group, decorated classroom contest and carols.</p>
+<img class="mascara" src="https://picsum.photos/300/300?random=4"></div>
+<div class="galeria"><img src="https://picsum.photos/300/200?random=41"><img src="https://picsum.photos/300/200?random=42"><img src="https://picsum.photos/300/200?random=43"></div>
+<video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+<audio controls src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"></audio>
+<form><h3>Christmas Exchange</h3><input placeholder="Your name and group"><input placeholder="What would you like to receive?"><textarea placeholder="Message..."></textarea><button>Join</button></form>
+</section>
+<p style="text-align:center;padding:15px">Computer Science Project - CETIS 128</p>
+</body>
+</html>
